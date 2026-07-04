@@ -1,0 +1,6 @@
+{
+  "name": "Alam Hospital Attock",
+  "description": "Premium landing page for Alam Hospital Attock featuring department details, specialist listings, facility lists, contact and booking systems, and floating WhatsApp accessibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
